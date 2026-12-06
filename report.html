@@ -35,7 +35,7 @@
 <a href="#"><span class="badge badge-primary"></span></a>
 </li>
 <li class="m-r-10">
-<a href="#"><span class="badge badge-primary">Dec 5, 2026 01:06:04 AM</span></a>
+<a href="#"><span class="badge badge-primary">Dec 6, 2026 12:18:54 AM</span></a>
 </li>
 </ul>
 </div>
@@ -68,6 +68,7 @@
 <ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
 <a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
 <a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
+<a class="dropdown-item" status="skip" href="#"><span>Skip</span><span class="status warning"></span></a>
 <div class="dropdown-divider"></div>
 <a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
 </ul>
@@ -82,7 +83,7 @@
           <div class="test-detail">
             <p class="name">loginCSVTest</p>
             <p class="text-sm">
-              <span>1:06:12 AM</span> / <span>00:00:02:133</span>
+              <span>12:19:04 AM</span> / <span>00:00:01:956</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -91,9 +92,9 @@
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-pass">loginCSVTest</h5>
-<span class='badge badge-success'>12.05.2026 1:06:12 AM</span>
-<span class='badge badge-danger'>12.05.2026 1:06:14 AM</span>
-<span class='badge badge-default'>00:00:02:133</span>
+<span class='badge badge-success'>12.06.2026 12:19:04 AM</span>
+<span class='badge badge-danger'>12.06.2026 12:19:06 AM</span>
+<span class='badge badge-default'>00:00:01:956</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -106,7 +107,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>1:06:14 AM</td>
+        <td>12:19:06 AM</td>
         <td>
           loginCSVTest PASSED
         </td>
@@ -116,40 +117,63 @@
 </div>
           </div>
         </li>
-        <li class="test-item"  status="pass" test-id="2"
+        <li class="test-item"  status="fail" test-id="2"
           author=""
           tag=""
           device="">
           <div class="test-detail">
             <p class="name">loginExcelTest</p>
             <p class="text-sm">
-              <span>1:06:12 AM</span> / <span>00:00:01:978</span>
-              <span class="badge pass-bg log float-right">Pass</span>
+              <span>12:19:04 AM</span> / <span>00:00:01:984</span>
+              <span class="badge fail-bg log float-right">Fail</span>
             </p>
           </div>
           <div class="test-contents d-none">
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">loginExcelTest</h5>
-<span class='badge badge-success'>12.05.2026 1:06:12 AM</span>
-<span class='badge badge-danger'>12.05.2026 1:06:14 AM</span>
-<span class='badge badge-default'>00:00:01:978</span>
+<h5 class="test-status text-fail">loginExcelTest</h5>
+<span class='badge badge-success'>12.06.2026 12:19:04 AM</span>
+<span class='badge badge-danger'>12.06.2026 12:19:06 AM</span>
+<span class='badge badge-default'>00:00:01:984</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
 <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
 </div>
 </div>
-</div><div class="detail-body mt-4">
+</div>    <div class="row mb-3"><div class="col-md-3">
+    
+
+<img data-featherlight='./screenshots/loginExcelTest - 2026-12-06_00-19-05.png' src="./screenshots/loginExcelTest - 2026-12-06_00-19-05.png">
+  
+    
+
+    </div></div>
+<div class="detail-body mt-4">
 <table class="table table-sm">
   <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
   <tbody>
       <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>1:06:14 AM</td>
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:19:05 AM</td>
         <td>
-          loginExcelTest PASSED
+          loginExcelTest FAILED
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>12:19:05 AM</td>
+        <td>
+          no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title="View my customer account"]/span"}
+  (Session info: chrome=158.0.8127.88)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.47.0', revision: '9175ed9 9175ed94d83e87cc3abeb7c9fd91367d17849d35'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1018-aws', java.version: '11.0.33.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d8ed358339ac9527781e20c05b2db812, findElement {using=xpath, value=//a[@title="View my customer account"]/span}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.88, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:40651}, goog:processID: 2556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:40651/devtoo..., se:cdpVersion: 158.0.8127.88, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d8ed358339ac9527781e20c05b2db812
         </td>
       </tr>
   </tbody>
@@ -164,7 +188,7 @@
           <div class="test-detail">
             <p class="name">loginTest</p>
             <p class="text-sm">
-              <span>1:06:20 AM</span> / <span>00:00:02:106</span>
+              <span>12:19:11 AM</span> / <span>00:00:01:959</span>
               <span class="badge fail-bg log float-right">Fail</span>
             </p>
           </div>
@@ -173,9 +197,9 @@
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-fail">loginTest</h5>
-<span class='badge badge-success'>12.05.2026 1:06:20 AM</span>
-<span class='badge badge-danger'>12.05.2026 1:06:22 AM</span>
-<span class='badge badge-default'>00:00:02:106</span>
+<span class='badge badge-success'>12.06.2026 12:19:11 AM</span>
+<span class='badge badge-danger'>12.06.2026 12:19:13 AM</span>
+<span class='badge badge-default'>00:00:01:959</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -185,7 +209,7 @@
 </div>    <div class="row mb-3"><div class="col-md-3">
     
 
-<img data-featherlight='./screenshots/loginTest - 2026-12-05_01-06-22.png' src="./screenshots/loginTest - 2026-12-05_01-06-22.png">
+<img data-featherlight='./screenshots/loginTest - 2026-12-06_00-19-13.png' src="./screenshots/loginTest - 2026-12-06_00-19-13.png">
   
     
 
@@ -196,14 +220,14 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log fail-bg">Fail</span></td>
-        <td>1:06:22 AM</td>
+        <td>12:19:13 AM</td>
         <td>
           loginTest FAILED
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log fail-bg">Fail</span></td>
-        <td>1:06:22 AM</td>
+        <td>12:19:13 AM</td>
         <td>
           expected [Omkar Gorivale] but found [Supriya Gorivale]
         </td>
@@ -220,7 +244,7 @@
           <div class="test-detail">
             <p class="name">loginTest</p>
             <p class="text-sm">
-              <span>1:06:20 AM</span> / <span>00:00:01:453</span>
+              <span>12:19:11 AM</span> / <span>00:00:01:333</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -229,9 +253,9 @@
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-pass">loginTest</h5>
-<span class='badge badge-success'>12.05.2026 1:06:20 AM</span>
-<span class='badge badge-danger'>12.05.2026 1:06:21 AM</span>
-<span class='badge badge-default'>00:00:01:453</span>
+<span class='badge badge-success'>12.06.2026 12:19:11 AM</span>
+<span class='badge badge-danger'>12.06.2026 12:19:13 AM</span>
+<span class='badge badge-default'>00:00:01:333</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -244,7 +268,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>1:06:21 AM</td>
+        <td>12:19:13 AM</td>
         <td>
           loginTest PASSED
         </td>
@@ -261,7 +285,7 @@
           <div class="test-detail">
             <p class="name">loginTest</p>
             <p class="text-sm">
-              <span>1:06:27 AM</span> / <span>00:00:02:176</span>
+              <span>12:19:18 AM</span> / <span>00:00:02:084</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -270,9 +294,9 @@
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-pass">loginTest</h5>
-<span class='badge badge-success'>12.05.2026 1:06:27 AM</span>
-<span class='badge badge-danger'>12.05.2026 1:06:29 AM</span>
-<span class='badge badge-default'>00:00:02:176</span>
+<span class='badge badge-success'>12.06.2026 12:19:18 AM</span>
+<span class='badge badge-danger'>12.06.2026 12:19:20 AM</span>
+<span class='badge badge-default'>00:00:02:084</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -285,7 +309,7 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>1:06:29 AM</td>
+        <td>12:19:20 AM</td>
         <td>
           loginTest PASSED
         </td>
@@ -302,7 +326,7 @@
           <div class="test-detail">
             <p class="name">addAddress</p>
             <p class="text-sm">
-              <span>1:06:29 AM</span> / <span>00:00:00:105</span>
+              <span>12:19:20 AM</span> / <span>00:00:00:091</span>
               <span class="badge fail-bg log float-right">Fail</span>
             </p>
           </div>
@@ -311,9 +335,9 @@
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-fail">addAddress</h5>
-<span class='badge badge-success'>12.05.2026 1:06:29 AM</span>
-<span class='badge badge-danger'>12.05.2026 1:06:29 AM</span>
-<span class='badge badge-default'>00:00:00:105</span>
+<span class='badge badge-success'>12.06.2026 12:19:20 AM</span>
+<span class='badge badge-danger'>12.06.2026 12:19:20 AM</span>
+<span class='badge badge-default'>00:00:00:091</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -323,7 +347,7 @@
 </div>    <div class="row mb-3"><div class="col-md-3">
     
 
-<img data-featherlight='./screenshots/addAddress - 2026-12-05_01-06-29.png' src="./screenshots/addAddress - 2026-12-05_01-06-29.png">
+<img data-featherlight='./screenshots/addAddress - 2026-12-06_00-19-20.png' src="./screenshots/addAddress - 2026-12-06_00-19-20.png">
   
     
 
@@ -334,24 +358,24 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log fail-bg">Fail</span></td>
-        <td>1:06:29 AM</td>
+        <td>12:19:20 AM</td>
         <td>
           addAddress FAILED
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log fail-bg">Fail</span></td>
-        <td>1:06:29 AM</td>
+        <td>12:19:20 AM</td>
         <td>
           no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title="Add my first address"]"}
   (Session info: chrome=158.0.8127.88)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
 Build info: version: '4.47.0', revision: '9175ed9 9175ed94d83e87cc3abeb7c9fd91367d17849d35'
-System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '11.0.33.1'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1018-aws', java.version: '11.0.33.1'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [4f0b85ea645609e1ca135f63b5e556d5, findElement {value=//a[@title="Add my first address"], using=xpath}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.88, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:39905}, goog:processID: 3123, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:39905/devtoo..., se:cdpVersion: 158.0.8127.88, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 4f0b85ea645609e1ca135f63b5e556d5
+Command: [47db28d626a0f8d37f9a3e65909dbd53, findElement {using=xpath, value=//a[@title="Add my first address"]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.88, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:33007}, goog:processID: 3279, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:33007/devtoo..., se:cdpVersion: 158.0.8127.88, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 47db28d626a0f8d37f9a3e65909dbd53
         </td>
       </tr>
   </tbody>
@@ -366,7 +390,7 @@ Session ID: 4f0b85ea645609e1ca135f63b5e556d5
           <div class="test-detail">
             <p class="name">verifyProductSearchTest</p>
             <p class="text-sm">
-              <span>1:06:36 AM</span> / <span>00:00:00:388</span>
+              <span>12:19:26 AM</span> / <span>00:00:00:403</span>
               <span class="badge fail-bg log float-right">Fail</span>
             </p>
           </div>
@@ -375,9 +399,9 @@ Session ID: 4f0b85ea645609e1ca135f63b5e556d5
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-fail">verifyProductSearchTest</h5>
-<span class='badge badge-success'>12.05.2026 1:06:36 AM</span>
-<span class='badge badge-danger'>12.05.2026 1:06:36 AM</span>
-<span class='badge badge-default'>00:00:00:388</span>
+<span class='badge badge-success'>12.06.2026 12:19:26 AM</span>
+<span class='badge badge-danger'>12.06.2026 12:19:27 AM</span>
+<span class='badge badge-default'>00:00:00:403</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -387,7 +411,7 @@ Session ID: 4f0b85ea645609e1ca135f63b5e556d5
 </div>    <div class="row mb-3"><div class="col-md-3">
     
 
-<img data-featherlight='./screenshots/verifyProductSearchTest - 2026-12-05_01-06-36.png' src="./screenshots/verifyProductSearchTest - 2026-12-05_01-06-36.png">
+<img data-featherlight='./screenshots/verifyProductSearchTest - 2026-12-06_00-19-27.png' src="./screenshots/verifyProductSearchTest - 2026-12-06_00-19-27.png">
   
     
 
@@ -398,24 +422,25 @@ Session ID: 4f0b85ea645609e1ca135f63b5e556d5
   <tbody>
       <tr class="event-row">
         <td><span class="badge log fail-bg">Fail</span></td>
-        <td>1:06:36 AM</td>
+        <td>12:19:27 AM</td>
         <td>
           verifyProductSearchTest FAILED
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log fail-bg">Fail</span></td>
-        <td>1:06:36 AM</td>
+        <td>12:19:27 AM</td>
         <td>
-          no such element: Unable to locate element: {"method":"css selector","selector":"#search_query_top"}
+          stale element reference: stale element not found
   (Session info: chrome=158.0.8127.88)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
 Build info: version: '4.47.0', revision: '9175ed9 9175ed94d83e87cc3abeb7c9fd91367d17849d35'
-System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '11.0.33.1'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1018-aws', java.version: '11.0.33.1'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [fac2660a38ddfa34d60c0548970a2c54, findElement {value=search_query_top, using=id}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.88, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:37537}, goog:processID: 3669, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:37537/devtoo..., se:cdpVersion: 158.0.8127.88, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: fac2660a38ddfa34d60c0548970a2c54
+Command: [c9dfad5213d611fa5bc310c399365082, sendKeysToElement {id=f.035DE53F2B8303A700C468C50143B573.d.7B3D6CC44DA232A3B28E75120B17E0D4.e.26, value=[Ljava.lang.CharSequence;@2ebf6a49}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.88, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:44231}, goog:processID: 3825, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:44231/devtoo..., se:cdpVersion: 158.0.8127.88, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on linux (c9dfad5213d611fa5bc310c399365082)] -> id: search_query_top]
+Session ID: c9dfad5213d611fa5bc310c399365082
         </td>
       </tr>
   </tbody>
@@ -423,25 +448,25 @@ Session ID: fac2660a38ddfa34d60c0548970a2c54
 </div>
           </div>
         </li>
-        <li class="test-item"  status="pass" test-id="8"
+        <li class="test-item"  status="skip" test-id="8"
           author=""
           tag=""
           device="">
           <div class="test-detail">
             <p class="name">checkoutTest</p>
             <p class="text-sm">
-              <span>1:06:37 AM</span> / <span>00:00:04:303</span>
-              <span class="badge pass-bg log float-right">Pass</span>
+              <span>12:19:27 AM</span> / <span>00:00:00:001</span>
+              <span class="badge skip-bg log float-right">Skip</span>
             </p>
           </div>
           <div class="test-contents d-none">
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">checkoutTest</h5>
-<span class='badge badge-success'>12.05.2026 1:06:37 AM</span>
-<span class='badge badge-danger'>12.05.2026 1:06:41 AM</span>
-<span class='badge badge-default'>00:00:04:303</span>
+<h5 class="test-status text-skip">checkoutTest</h5>
+<span class='badge badge-success'>12.06.2026 12:19:27 AM</span>
+<span class='badge badge-danger'>12.06.2026 12:19:27 AM</span>
+<span class='badge badge-default'>00:00:00:001</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -453,10 +478,10 @@ Session ID: fac2660a38ddfa34d60c0548970a2c54
   <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
   <tbody>
       <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>1:06:41 AM</td>
+        <td><span class="badge log skip-bg">Skip</span></td>
+        <td>12:19:27 AM</td>
         <td>
-          checkoutTest PASSED
+          checkoutTest SKIPPED
         </td>
       </tr>
   </tbody>
@@ -478,25 +503,25 @@ Session ID: fac2660a38ddfa34d60c0548970a2c54
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Started</p>
-<h3>Dec 5, 2026 01:06:04 AM</h3>
+<h3>Dec 6, 2026 12:18:54 AM</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Ended</p>
-<h3>Dec 5, 2026 01:06:41 AM</h3>
+<h3>Dec 6, 2026 12:19:27 AM</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0 text-pass">Tests Passed</p>
-<h3>5</h3>
+<h3>3</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0 text-fail">Tests Failed</p>
-<h3>3</h3>
+<h3>4</h3>
 </div></div>
 </div>
 </div>
@@ -512,13 +537,13 @@ Session ID: fac2660a38ddfa34d60c0548970a2c54
 </div>
 </div>
 <div class="card-footer">
-<div><small data-tooltip='62%'>
-<b>5</b> tests passed
+<div><small data-tooltip='37%'>
+<b>3</b> tests passed
 </small>
 </div>
 <div>
-<small data-tooltip='37%'><b>3</b> tests failed,
-<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+<small data-tooltip='50%'><b>4</b> tests failed,
+<b>1</b> skipped, <b data-tooltip='0%'>0</b> others
 </small>
 </div>
 </div>
@@ -535,10 +560,10 @@ Session ID: fac2660a38ddfa34d60c0548970a2c54
 </div>
 </div>
 <div class="card-footer">
-<div><small data-tooltip='45%'><b>5</b> events passed</small></div>
+<div><small data-tooltip='25%'><b>3</b> events passed</small></div>
 <div>
-<small data-tooltip='54%'><b>6</b> events failed,
-<b data-tooltip='%'>0</b> others
+<small data-tooltip='66%'><b>8</b> events failed,
+<b data-tooltip='%'>1</b> others
 </small>
 </div>
 </div>
@@ -554,7 +579,7 @@ Session ID: fac2660a38ddfa34d60c0548970a2c54
 </div></div>
 <script>
 var timeline = {
-"loginCSVTest":2.133,"loginExcelTest":1.978,"loginTest":2.106,"loginTest":1.453,"loginTest":2.176,"addAddress":0.105,"verifyProductSearchTest":0.388,"checkoutTest":4.303
+"loginCSVTest":1.956,"loginExcelTest":1.984,"loginTest":1.959,"loginTest":1.333,"loginTest":2.084,"addAddress":0.091,"verifyProductSearchTest":0.403,"checkoutTest":0.001
 };
 </script>
 <div class="row">
@@ -563,10 +588,10 @@ var timeline = {
 <script>
 var statusGroup = {
 parentCount: 5,
-passParent: 5,
-failParent: 3,
+passParent: 3,
+failParent: 4,
 warningParent: 0,
-skipParent: 0,
+skipParent: 1,
 childCount: 5,
 passChild: 0,
 failChild: 0,
@@ -580,10 +605,10 @@ warningGrandChild: 0,
 skipGrandChild: 0,
 infoGrandChild: 0,
 eventsCount: 5,
-passEvents: 5,
-failEvents: 6,
+passEvents: 3,
+failEvents: 8,
 warningEvents: 0,
-skipEvents: 0,
+skipEvents: 1,
 infoEvents: 0
 };
 </script>        </div>
